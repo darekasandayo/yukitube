@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: contoso0z15351
+    name: iamwinner
     env: python
     region: Oregon
     plan: free
